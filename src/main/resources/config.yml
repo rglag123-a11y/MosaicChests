@@ -1,0 +1,24 @@
+# Tryb auto: gdy dziala MosaicItems 0.5+, jedna wspolna paczka wysylana przez MosaicItems.
+# Ustawienia HTTP ponizej sa uzywane TYLKO w trybie standalone.
+http:
+  enabled: true
+  bind: '0.0.0.0'
+  port: 8124
+public-base-url: 'http://example.invalid:8124'
+pack:
+  # auto | mosaicitems (wymagany) | standalone (oddzielna paczka)
+  mode: auto
+  send-on-join: true
+  delay-ticks: 100
+  required: false
+  # Ponowne dodanie wlasnej paczki po zaladowaniu paczki innego pluginu.
+  reapply-after-other-pack: true
+  reapply-delay-ticks: 40
+  cooldown-ticks: 100
+
+# Ruletka jest prezentacja juz wylosowanej i rozliczonej nagrody, nie drugim losowaniem.
+roulette:
+  enabled: true
+  duration-ticks: 100
+  result-hold-ticks: 20
+  sound: true

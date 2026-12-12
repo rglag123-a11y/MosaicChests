@@ -1,0 +1,108 @@
+engine:
+  tick-interval: 2
+  max-placed: 128
+  select-distance: 8
+  view-distance: 48
+  retry-ticks: 100
+activation:
+  include-spectators: false
+  include-invisible: true
+defaults:
+  open-radius: 5
+  close-radius: 5.25
+  open-ticks: 20
+  close-ticks: 20
+  rotation-degrees-per-tick: 0.8
+  lid-lift: 0.3333333333333333
+  core-lift: 0.10
+  scale: 1.5
+  hover: 0.25
+  bob-height: 0
+  bob-period: 100
+  cycle:
+    enabled: true
+    hold-open-ticks: 60
+    closed-pause-ticks: 10
+  preview:
+    enabled: true
+    max-items: 4
+  light:
+    block: 15
+    sky: 15
+models:
+  body:
+    model: mosaicchests:item/lucky_body
+  lid:
+    model: mosaicchests:item/lucky_lid
+  core:
+    model: mosaicchests:item/lucky_core
+  epicka_body:
+    model: mosaicchests:item/epicka_body
+  epicka_lid:
+    model: mosaicchests:item/epicka_lid
+  epicka_core:
+    model: mosaicchests:item/epicka_core
+  legendarna_body:
+    model: mosaicchests:item/legendarna_body
+  legendarna_lid:
+    model: mosaicchests:item/legendarna_lid
+  legendarna_core:
+    model: mosaicchests:item/legendarna_core
+  mityczna_body:
+    model: mosaicchests:item/mityczna_body
+  mityczna_lid:
+    model: mosaicchests:item/mityczna_lid
+  mityczna_core:
+    model: mosaicchests:item/mityczna_core
+  inferno_fire:
+    model: mosaicchests:item/inferno_fire
+  inferno_skull:
+    model: mosaicchests:item/inferno_skull
+chests:
+  gold:
+    body-item: body
+    lid-item: lid
+    core-item: core
+  epicka:
+    body-item: epicka_body
+    lid-item: epicka_lid
+    core-item: epicka_core
+    animation: hinge
+    lid-angle: 82
+    hinge-y: 0.125
+    hinge-z: 0.3125
+    lid-lift: 0
+    core-lift: 0
+    rotation-degrees-per-tick: 0
+    scale: 1.5
+    hover: 0.25
+    bob-height: 0
+  legendarna:
+    body-item: legendarna_body
+    lid-item: legendarna_lid
+    core-item: legendarna_core
+    animation: hinge
+    lid-angle: 82
+    hinge-y: 0.125
+    hinge-z: 0.3125
+    lid-lift: 0
+    core-lift: 0
+    rotation-degrees-per-tick: 0
+    scale: 1.5
+    hover: 0.25
+    bob-height: 0
+  mityczna:
+    inferno: true
+    body-item: mityczna_body
+    lid-item: mityczna_lid
+    core-item: mityczna_core
+    animation: hinge
+    lid-angle: 82
+    hinge-y: 0.125
+    hinge-z: 0.3125
+    lid-lift: 0
+    core-lift: 0
+    rotation-degrees-per-tick: 0
+    scale: 1.5
+    hover: 0.25
+    bob-height: 0

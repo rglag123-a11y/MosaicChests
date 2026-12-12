@@ -1,0 +1,21 @@
+name: MosaicChests
+version: 0.5.2
+main: pl.mosaicchests.MosaicChests
+api-version: '1.21.4'
+author: przek0nanie_
+softdepend: [MosaicItems, ViaVersion]
+description: Animowane skrzynie 3D z indywidualnym dropem i fizycznymi kluczami.
+commands:
+  mosaicchests:
+    aliases: [mch]
+    description: Dekoracyjne luckyblocki 3D
+    usage: /mch help
+permissions:
+  mosaicchests.admin:
+    default: op
+  mosaicchests.open:
+    default: true
+    description: Otwieranie skrzyn z pasujacym fizycznym kluczem
+  mosaicchests.preview:
+    default: true
+    description: Podglad dropu przez LPM bez zuzywania klucza

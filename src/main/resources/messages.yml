@@ -1,0 +1,163 @@
+chests:
+  size-restored: "Przywrocono rozmiary sprzed powiekszenia 0.4.1 i dopasowano wysokosc pozycji. Backup: {0}."
+  size-backup-missing: "Nie znaleziono backupu pierwotnych rozmiarow: {0}. Przywroc backup-size-0.4.1-* przed ponownym startem; nie zgaduje niestandardowej skali."
+  size-upgraded: "Gold, epicka, legendarna i mityczna powiekszone do skali minimum 1.8. Backup configu/pozycji: {0}. Zachowano wysokosc nad podlozem."
+  detail-upgrade: "Nowe detale luckyblocka zainstalowane. Backup: {0}. Dostepne dekoracje: gold, epicka, legendarna, mityczna. Po starcie wykonaj /mi texturepack."
+  visual-upgrade: "Wyglad gold zaktualizowany: 1.5 x 1.5, otwarty 2, odstep 0.25. Kopia poprzednich plikow: {0}. Przebuduj wspolna paczke /mi texturepack."
+  building: '&fBuduje paczke MosaicChests...'
+  built: '&fGotowe: {0} modeli, {1} dekoracji. Paczka: {2}'
+  client: '&fMosaicChests 0.1 obsluguje klienta Java 1.21.4; pomijam protokol {0}.'
+  console-pack: '&fUzycie: /mch pack <gracz|all>'
+  engine: Wymagany silnik Paper 1.21.4.
+  error: '&fBlad MosaicChests: &d{0}'
+  failed: '&fPaczka MosaicChests nie zostala zaladowana: {0}.'
+  help: '&dMosaicChests 0.5.2 &f| /mch list | /mch place gold | /mch info [UUID] | /mch remove [UUID] | /mch texturepack | /mch pack | /mch reload'
+  invalid-assets: 'Niepoprawne lub niekompletne assety: {0}'
+  invalid-config: Niepoprawny config.yml.
+  no-textures: Paczka nie jest jeszcze gotowa.
+  pack-description: MosaicChests - 7 typow skrzyn, klucze i ruletka
+  sent: '&fDodano prosbe o paczke MosaicChests.'
+  started: 'MosaicChests 0.5.2 uruchomiony. HTTP: {0}.'
+  unknown-player: '&fGracz musi byc online.'
+  url: '&fUstaw public-base-url w config.yml i otworz port HTTP MosaicChests; potem zrestartuj serwer.'
+  usage: '&fNieznana komenda. /mch help'
+  external: '&fHosting zewnetrzny: wgraj nowy ZIP z packs/ na hosting przed wyslaniem paczki graczom.'
+diagnostics:
+  via-connect: 'Nie udalo sie polaczyc z API ViaVersion: {0}'
+  via-disabled: ViaVersion jest zainstalowane, ale wylaczone.
+  via-proxy: Brak protokolu klienta. Przy ViaVersion na proxy zainstaluj zgodna integracje na backendzie; patrz README.
+  via-read: 'Blad odczytu protokolu ViaVersion: {0}'
+importer:
+  busy: '&fPoczekaj na zakonczenie importowania lub budowania.'
+json:
+  unsupported-json-type-0: 'Unsupported JSON type: {0}'
+lucky:
+  invalid-animation: "Niepoprawna animacja skrzyni {0}: animation lift/hinge, lid-angle 0..110, hinge-y/z -1..1."
+  console-id: 'Konsola wymaga pelnego UUID: /mch remove <UUID> albo /mch info <UUID>'
+  definition-in-use: 'Nie usuwaj definicji {0}: jest uzywana przez dekoracje {1}. Najpierw /mch remove <UUID>.'
+  distinct-parts: '{0}: body-item, lid-item i core-item musza byc trzema roznymi itemami.'
+  error: '&fBlad dekoracji: &d{0}'
+  integer-required: 'Wymagana liczba calkowita: {0}'
+  invalid-definition: Niepoprawne parametry luckyblocka {0}. Sprawdz zakresy w LUCKYBLOCK.md.
+  invalid-motion: Niepoprawny stan animacji luckyblocka.
+  invalid-placement: Niepoprawna pozycja dekoracji luckyblocka.
+  invalid-settings: Niepoprawne ustawienia chests.yml.
+  invalid-step: Niepoprawny krok animacji luckyblocka.
+  invalid-store: Niepoprawny decorations.json. Odtworz backup; nie kasuj rejestru bez sprawdzenia.
+  list: '&fLuckyblocki: &d{0}&f. Postawione: {1}; aktywne w zaladowanych chunkach: {2}.'
+  look-at-floor: Patrz na pelny blok podloza w zasiegu ustawionym w chests.yml.
+  lowered-limit: 'Nowy limit dekoracji jest mniejszy od liczby postawionych obiektow: {0}.'
+  model-required: 'Luckyblock {0}: czesc {1} wymaga istniejacego itemu z wlasnym modelem JSON.'
+  no-permission: '&fBrak uprawnien: &dmosaicchests.admin'
+  not-found: Nie znaleziono dekoracji w zasiegu lub o podanym UUID.
+  not-ready: Dekoracje nie sa jeszcze gotowe. Zaczekaj na poprawne zbudowanie paczki.
+  number-required: 'Wymagana wartosc liczbowa: {0}'
+  outside-world: Brak miejsca pod limitem wysokosci swiata lub poza worldborder.
+  placed: '&fUstawiono dekoracyjnego luckyblocka &d{0}&f. Otwieranie przy podejsciu na {1} blokow. Bez nagrod i ekwipunku.'
+  placed-limit: Osiagnieto limit {0} dekoracji. Sprawdz chests.yml.
+  placed-line: '&d{0} &f| {1} | swiat {2} | {3}, {4}, {5}'
+  player-only: Dekoracje ustawia gracz, patrzac na podloze.
+  removed: '&fUsunieto dekoracje &d{0}&f, bez dropu i bez zmiany blokow swiata.'
+  spawn-failed: 'Nie utworzono dekoracji {0}: {1}. Proba zostanie ponowiona.'
+  store-limit: Przekroczono twardy limit 1000 dekoracji.
+  too-close: W tym miejscu jest juz dekoracja; wybierz inne miejsce.
+  unknown-definition: Nieznany luckyblock. /mch list
+  usage: '&f/mch list | /mch place <namespace:id> | /mch info [UUID] | /mch remove [UUID]'
+pack:
+  prompt: Pobierz tekstury dekoracji MosaicChests.
+prefix: '&8[&dMosaicChests&8] &f'
+safefiles:
+  symlink-niedozwolony-0: 'Symlink niedozwolony: {0}'
+style:
+  small-caps: true
+  white-purple: true
+bridge:
+  unsafe: 'Niebezpieczna sciezka podczas laczenia paczek: {0}'
+  limit: Przekroczono limit danych laczonego pakietu.
+  incomplete: Brak definicji item_model w paczce MosaicChests.
+  foreign: Folder {0} juz istnieje i nie jest zarzadzany przez MosaicChests. Zrob backup i zmien jego polozenie; nie nadpisano go.
+  edited: 'Plik zarzadzanego eksportu zostal recznie zmieniony lub dodany/usuniety: {0}. Zrob backup i przenies caly mosaicchests_bridge poza contents.
+    Zrodla edytuj w MosaicChests/assets, nie w eksporcie.'
+  mode: pack.mode musi miec wartosc auto, mosaicitems albo standalone.
+  no-manager: Nie dziala MosaicItems. Tryb mosaicitems wymaga wlaczonego MosaicItems 0.5+; tryb zmienisz w config.yml po restarcie.
+  ready: '&fModele przekazano do wspolnej paczki: &d{0}&f. Wysyla ja tylko MosaicItems. Po pierwszym starcie wykonaj /mi texturepack.'
+  build: '&fUruchamiam budowanie i wysylke wspolnej paczki przez MosaicItems. Wynik pojawi sie w konsoli. Jesli budowanie juz trwa, po jego zakonczeniu
+    ponow /mi texturepack.'
+  send: '&fProsbe o wspolna paczke wysyla MosaicItems.'
+
+crates:
+  invalid-name: 'Nazwa musi miec 1..40 znakow: male litery a-z, cyfry, _ lub -. Bez spacji.'
+  unsafe: 'Niebezpieczna sciezka (symlink): {0}'
+  limit: 'Przekroczono limit danych skrzyni (45 nagrod, 32 KiB na przedmiot, 1000 plikow).'
+  duplicate: 'Powtorzona nazwa lub UUID pozycji w plikach skrzyn.'
+  invalid-file: 'Niepoprawny config skrzyni: {0}'
+  invalid-drop: 'Niepoprawna nagroda lub waga: {0}'
+  name-used: 'Nazwa {0} jest juz zajeta. Takze usuniete pozycje zachowuja swoj config.'
+  changed: 'Config zmienil sie w trakcie edycji. Zamknij edytor, sprawdz plik i otworz go ponownie.'
+  no-drops: 'Brak aktywnego dropu. Administrator musi dodac nagrody i dodatnie wagi.'
+  invalid-secret: 'Uszkodzony key-secret.txt. Przywroc go z backupu; nie kasuj go.'
+  invalid-item: 'Niepoprawny przedmiot nagrody lub liczba sztuk w stosie.'
+  inactive: 'Pozycja {0} nie jest juz postawiona. Jej config zostal zachowany.'
+  edit-usage: 'Uzycie jako gracz: /mch editdrop <nazwa>'
+  give-usage: 'Uzycie: /mch givekey <nick> <nazwa> [ilosc]'
+  giveall-usage: 'Uzycie: /mch givekeyall <nazwa> [ilosc]'
+  amount: 'Ilosc kluczy musi byc calkowita od 1 do 64.'
+  given: 'Wydano {0} kluczy do {1} dla {2}.'
+  given-all: 'Klucze do {1}: po {0} szt. Wydano {2} graczom online, pominieto {3} z pelnym ekwipunkiem.'
+  give-full: 'Nie wydano Ci kluczy: zwolnij miejsce w ekwipunku i skontaktuj sie z administracja.'
+  error: 'Blad skrzyni: {0}'
+  invalid-key-material: 'key.material musi wskazywac istniejacy przedmiot Minecrafta.'
+  inventory-full: 'Zwolnij miejsce na kazda mozliwa nagrode. Nie zuzyto klucza.'
+  received: 'Otrzymales {0} kluczy do skrzyni {1}.'
+  item-too-large: 'Przedmiot ma za duzo danych (limit 32 KiB).'
+  edit-busy: 'Drop tej skrzyni jest teraz edytowany. Sprobuj po zakonczeniu edycji.'
+  editor-title: '&dDrop &f| {0}'
+  editor-filler: '&fEdytor KOPII nagrod'
+  editor-save: '&dZAPISZ DROP &f| potem ustaw wagi w configu'
+  editor-cancel: '&fANULUJ bez zapisu'
+  editor-help: 'Kliknij przedmiot w swoim ekwipunku, aby dodac jego KOPIE. Kliknij nagrode u gory, aby usunac kopie. Zielony przycisk zapisuje; zamkniecie anuluje. Twoje przedmioty nie sa zabierane.'
+  editor-full: 'Edytor miesci maksymalnie 45 nagrod.'
+  saved: 'Zapisano drop {0}. Nowe pozycje maja weight 100. Wagi zmienisz w crates/{0}.yml. Config jest czytany przy otwieraniu.'
+  discarded: 'Zamknieto edytor bez zapisu. Twoje przedmioty nie zostaly zmienione.'
+  disabled: 'Ta skrzynia jest wylaczona w configu.'
+  need-key: 'Trzymaj w glownej rece pasujacy klucz do skrzyni {0} i kliknij PPM.'
+  open-error: 'Nieudane otwarcie przez {0}, pozycja {1}: {2}'
+  audit-error: 'Nie zapisano dziennika otwarcia: {0}. Nagroda zostala juz wydana.'
+  won: 'Skrzynia {0}: otrzymales {1} x {2}.'
+  placed: 'Postawiono skrzynie {0} (kategoria {1}, otwieranie w promieniu {2}). Utworzono crates/{0}.yml. Drop ustaw przez /mch editdrop {0}'
+  placed-line: 'Nazwa {0} | UUID {1} | typ {2} | swiat {3} | {4}, {5}, {6}'
+  help: '/mch place <typ> [nazwa] | /mch editdrop <nazwa> | /mch givekey <nick> <nazwa> [ilosc] | /mch givekeyall <nazwa> [ilosc]'
+
+cinema:
+  mythic-upgraded: "Zainstalowano nowa mityczna i male waniliowe blaze rody. Backup: {0}. Po eksporcie wykonaj /mi texturepack."
+  regal-upgraded: "Zainstalowano zaakceptowane modele epickiej/legendarnej i blaze rodow. Backup: {0}. Po eksporcie wykonaj /mi texturepack."
+  ornament-settings: "Niepoprawne ornaments w chests.yml (intensity 0..1, speed 0.1..2, przelaczniki true/false)."
+  ornament-error: "Przerwano ozdoby skrzyni; kolejna proba za 5 s: {0}"
+  demonic-upgraded: "Zainstalowano demoniczna mityczna i pomniejszono dodatkowe typy. Backup: {0}. Po koncu budowania wykonaj /mi texturepack."
+  infernal-error: "Przerwano efekty mitycznej; proba ponownie za 5 s: {0}"
+  skull-upgraded: "Nowa czaszka mitycznej zainstalowana. Backup poprzedniego modelu: {0}. Po starcie wykonaj /mi texturepack."
+  invalid-settings: 'Niepoprawne ustawienia cyklu lub podgladu. hold-open-ticks/pause: 1..12000, preview.max-items: 1..6, enabled/inferno: true lub false.'
+  missing-effects: 'Brak modeli inferno_fire lub inferno_skull dla efektu mitycznej.'
+  upgraded: 'Zainstalowano pioruny i puste wnetrza. Kopia poprzednich modeli: {0}. Po starcie przebuduj wspolna paczke /mi texturepack.'
+  preview-error: 'Nie mozna zaktualizowac podgladu/efektu skrzyni {0}: {1}'
+
+menus:
+  invalid-settings: 'Niepoprawne roulette w config.yml: duration-ticks 40..300, result-hold-ticks 0..100.'
+  busy: '&fPoczekaj na zakonczenie obecnego otwarcia.'
+  preview-title: '&dDrop &f| {0}'
+  chance: '&fSzansa: &d{0}%'
+  weight: '&fWaga: &d{0}'
+  inactive-drop: '&8Nie bierze udzialu w losowaniu'
+  filler: ' '
+  close: '&dZAMKNIJ'
+  preview-info: '&fWybierz tryb otwarcia ponizej | wymagany klucz'
+  preview-disabled: '&fSkrzynia wylaczona | tylko podglad'
+  spin-title: '&dLosowanie &f| {0}'
+  top-marker: '&d▼ WYGRANA ▼'
+  bottom-marker: '&d▲ WYGRANA ▲ &f| nagroda juz zabezpieczona'
+  animation-error: 'Przerwano prezentacje skrzyni {0}: {1}. Nagroda zostala juz wydana.'
+  open-animated: '&dOTWORZ Z ANIMACJA &f| LPM | 1 klucz'
+  open-instant: '&dOTWORZ BEZ ANIMACJI &f| LPM | 1 klucz'
+  animation-disabled: '&fAnimacja wylaczona przez administratora'
+  cannot-open: '&fNie mozesz teraz otwierac skrzyn lub nie masz uprawnienia mosaicchests.open.'
+  too-far: '&fPodejdz do skrzyni i upewnij sie, ze ja widzisz.'

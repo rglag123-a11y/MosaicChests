@@ -1,0 +1,25 @@
+{
+  "ambientocclusion": false,
+  "textures": {
+    "side": "mosaicchests:block/lucky_side",
+    "top": "mosaicchests:block/lucky_top",
+    "inside": "mosaicchests:block/lucky_inside",
+    "core": "mosaicchests:block/lucky_core",
+    "particle": "mosaicchests:block/lucky_side"
+  },
+  "elements": [],
+  "display": {
+    "gui": {
+      "rotation": [
+        25,
+        35,
+        0
+      ],
+      "scale": [
+        0.65,
+        0.65,
+        0.65
+      ]
+    }
+  }
+}

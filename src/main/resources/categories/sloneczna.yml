@@ -1,0 +1,12 @@
+# Szablon dla NOWYCH pozycji typu sloneczna; istniejace pliki crates/*.yml sa niezalezne.
+# Drop dodaj przez /mch editdrop <nazwa>, a wagi zmien w crates/<nazwa>.yml.
+enabled: true
+display-name: 'Sloneczna Kuznia'
+key:
+  material: TRIPWIRE_HOOK
+  name: '&dKlucz &f{name}'
+  lore:
+    - '&fSkrzynia: &d{name}'
+    - '&fTrzymaj w glownej rece i kliknij skrzynie PPM.'
+    - '&fJedno otwarcie zuzywa jeden klucz.'
+drops: {}
