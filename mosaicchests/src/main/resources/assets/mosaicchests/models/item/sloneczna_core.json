@@ -1,0 +1,32 @@
+{
+  "ambientocclusion": true,
+  "textures": {
+    "cba853e": "mosaicchests:block/sloneczna_cba853e",
+    "c302027": "mosaicchests:block/sloneczna_c302027",
+    "c40202b": "mosaicchests:block/sloneczna_c40202b",
+    "cffdaa2": "mosaicchests:block/sloneczna_cffdaa2",
+    "c26151c": "mosaicchests:block/sloneczna_c26151c",
+    "c4c3033": "mosaicchests:block/sloneczna_c4c3033",
+    "c71303b": "mosaicchests:block/sloneczna_c71303b",
+    "ce5d2b1": "mosaicchests:block/sloneczna_ce5d2b1",
+    "c9a4a3c": "mosaicchests:block/sloneczna_c9a4a3c",
+    "cf17d40": "mosaicchests:block/sloneczna_cf17d40",
+    "cffbd60": "mosaicchests:block/sloneczna_cffbd60",
+    "particle": "mosaicchests:block/sloneczna_cba853e"
+  },
+  "elements": [],
+  "display": {
+    "gui": {
+      "rotation": [
+        25,
+        145,
+        0
+      ],
+      "scale": [
+        0.55,
+        0.55,
+        0.55
+      ]
+    }
+  }
+}

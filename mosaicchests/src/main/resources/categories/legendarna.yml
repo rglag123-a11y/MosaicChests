@@ -1,0 +1,15 @@
+enabled: true
+display-name: 'Legendarna'
+key:
+  material: TRIPWIRE_HOOK
+  model: klucz_legendarny
+  name: '<gradient:{kolor}:{kolor2}><bold>{ikona} ᴋʟᴜᴄᴢ ʟᴇɢᴇɴᴅᴀʀɴʏ {ikona}</bold></gradient>'
+  lore:
+    - '<gradient:{kolor}:{kolor2}>━━━━━━━━━━━━━━━━━━━━</gradient>'
+    - '&7ᴏᴛᴡɪᴇʀᴀ ꜱᴋʀᴢʏɴɪᴇ <gradient:{kolor}:{kolor2}>ʟᴇɢᴇɴᴅᴀʀɴᴀ</gradient>'
+    - ''
+    - '&7ᴘᴘᴍ &8» &fᴏᴛᴡᴏʀᴢ ꜱᴋʀᴢʏɴɪᴇ'
+    - '&7ʟᴘᴍ &8» &fᴘᴏᴅɢʟᴀᴅ ɴᴀɢʀᴏᴅ'
+    - '&7ᴊᴇᴅᴇɴ ᴋʟᴜᴄᴢ &8» &fᴊᴇᴅɴᴏ ᴏᴛᴡᴀʀᴄɪᴇ'
+    - '<gradient:{kolor}:{kolor2}>━━━━━━━━━━━━━━━━━━━━</gradient>'
+drops: {}

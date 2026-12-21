@@ -1,0 +1,31 @@
+{
+  "ambientocclusion": true,
+  "textures": {
+    "ca46a47": "mosaicchests:block/glebinowa_ca46a47",
+    "c102b30": "mosaicchests:block/glebinowa_c102b30",
+    "c173c40": "mosaicchests:block/glebinowa_c173c40",
+    "cd6d0ac": "mosaicchests:block/glebinowa_cd6d0ac",
+    "c0e272c": "mosaicchests:block/glebinowa_c0e272c",
+    "c28504d": "mosaicchests:block/glebinowa_c28504d",
+    "c246b69": "mosaicchests:block/glebinowa_c246b69",
+    "c3b8b80": "mosaicchests:block/glebinowa_c3b8b80",
+    "c9ef5cc": "mosaicchests:block/glebinowa_c9ef5cc",
+    "ce6a48d": "mosaicchests:block/glebinowa_ce6a48d",
+    "particle": "mosaicchests:block/glebinowa_ca46a47"
+  },
+  "elements": [],
+  "display": {
+    "gui": {
+      "rotation": [
+        25,
+        145,
+        0
+      ],
+      "scale": [
+        0.55,
+        0.55,
+        0.55
+      ]
+    }
+  }
+}

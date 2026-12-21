@@ -1,0 +1,31 @@
+{
+  "ambientocclusion": true,
+  "textures": {
+    "cb4b0c6": "mosaicchests:block/astralna_cb4b0c6",
+    "c211a32": "mosaicchests:block/astralna_c211a32",
+    "c242137": "mosaicchests:block/astralna_c242137",
+    "ce3d9ed": "mosaicchests:block/astralna_ce3d9ed",
+    "c141321": "mosaicchests:block/astralna_c141321",
+    "c39304b": "mosaicchests:block/astralna_c39304b",
+    "c55417b": "mosaicchests:block/astralna_c55417b",
+    "c7560a1": "mosaicchests:block/astralna_c7560a1",
+    "c99f2f0": "mosaicchests:block/astralna_c99f2f0",
+    "c9771ef": "mosaicchests:block/astralna_c9771ef",
+    "particle": "mosaicchests:block/astralna_cb4b0c6"
+  },
+  "elements": [],
+  "display": {
+    "gui": {
+      "rotation": [
+        25,
+        145,
+        0
+      ],
+      "scale": [
+        0.55,
+        0.55,
+        0.55
+      ]
+    }
+  }
+}

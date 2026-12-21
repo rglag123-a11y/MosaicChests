@@ -1,0 +1,10 @@
+enabled: true
+display-name: 'Luckyblock'
+key:
+  material: TRIPWIRE_HOOK
+  name: '&eKlucz &f{name}'
+  lore:
+    - '&fSkrzynia: &d{name}'
+    - '&fTrzymaj w glownej rece i kliknij skrzynie PPM.'
+    - '&fJedno otwarcie zuzywa jeden klucz.'
+drops: {}

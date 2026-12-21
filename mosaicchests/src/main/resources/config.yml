@@ -1,0 +1,125 @@
+http:
+  enabled: true
+  bind: '0.0.0.0'
+  port: 8124
+public-base-url: 'http://example.invalid:8124'
+pack:
+  mode: auto
+  send-on-join: true
+  delay-ticks: 100
+  required: false
+  reapply-after-other-pack: true
+  reapply-delay-ticks: 40
+  cooldown-ticks: 100
+
+roulette:
+  enabled: true
+  duration-ticks: 100
+  sound: true
+
+stawianie:
+  na-ziemi: true
+
+hologram:
+  wlaczony: true
+  wysokosc: 1.0
+  skala: 1.0
+  tlo: false
+  cien: true
+  linie:
+    - '<gradient:{kolor}:{kolor2}><bold>{ikona} {nazwa} {ikona}</bold></gradient>'
+    - '&7ᴘᴘᴍ &8» &fᴏᴛᴡᴏʀᴢ  &8|  &7ʟᴘᴍ &8» &fᴘᴏᴅɢʟᴀᴅ'
+  wylaczona:
+    - '&#F87171✖ ᴡʏʟᴀᴄᴢᴏɴᴀ'
+
+odpychanie:
+  wlaczone: true
+  sila: 0.6
+  wysokosc: 0.25
+  dzwiek: 'entity.villager.no'
+
+wyglad:
+  small-caps-nazwy: true
+  skrzynie:
+    gold:
+      ikona: '✦'
+      kolor: '#FACC15'
+      kolor2: '#F59E0B'
+    epicka:
+      ikona: '✧'
+      kolor: '#A855F7'
+      kolor2: '#E879F9'
+    legendarna:
+      ikona: '★'
+      kolor: '#F97316'
+      kolor2: '#FBBF24'
+    mityczna:
+      ikona: '☠'
+      kolor: '#DC2626'
+      kolor2: '#F87171'
+    astralna:
+      ikona: '✵'
+      kolor: '#818CF8'
+      kolor2: '#C4B5FD'
+    glebinowa:
+      ikona: '♆'
+      kolor: '#14B8A6'
+      kolor2: '#22D3EE'
+    sloneczna:
+      ikona: '☀'
+      kolor: '#FDE047'
+      kolor2: '#FB923C'
+  domyslna:
+    ikona: '✦'
+    kolor: '#A855F7'
+    kolor2: '#E879F9'
+
+  menu:
+    rzedy: 6
+    wypelnienie: BLACK_STAINED_GLASS_PANE
+    masowe-przycisk: CHEST
+    animacja-wl: LIME_DYE
+    animacja-wyl: GRAY_DYE
+    zamknij: BARRIER
+    powrot: ARROW
+    slot-animacja: 48
+    slot-masowe: 49
+    slot-zamknij: 50
+    masowe:
+      wlaczone: true
+      rzedy: 3
+      ilosci: [2, 3, 4, 5, 6]
+      sloty: [11, 12, 13, 14, 15]
+      slot-klucze: 4
+      slot-powrot: 22
+
+  animacja-3d:
+    przedmioty: 8
+    promien: 1.3
+    wysokosc: 1.0
+    obroty: 2.5
+    wylot-tickow: 12
+    pokaz-tickow: 40
+    odlot-tickow: 10
+    skala: 0.275
+    skala-wygranej: 0.5
+    podswietlenie: true
+    czasteczki: true
+    dzwiek-start: 'block.ender_chest.open'
+    dzwiek-tyk: 'block.note_block.hat'
+    dzwiek-odlot: 'entity.item.pickup'
+    etykiety: wszystkie
+    etykieta-skala: 0.7
+    etykieta-tlo: false
+
+  wygrana:
+    napis: true
+    napis-czas:
+      pojawienie: 5
+      trwanie: 50
+      znikanie: 15
+    czasteczki: true
+    ogloszenia: true
+    ogloszenie-ponizej-procent: 1.0
+    dzwiek: 'entity.player.levelup'
+    dzwiek-rzadkiej: 'ui.toast.challenge_complete'

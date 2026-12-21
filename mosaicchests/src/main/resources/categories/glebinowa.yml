@@ -1,0 +1,10 @@
+enabled: true
+display-name: 'Skarbiec Glebin'
+key:
+  material: TRIPWIRE_HOOK
+  name: '&dKlucz &f{name}'
+  lore:
+    - '&fSkrzynia: &d{name}'
+    - '&fTrzymaj w glownej rece i kliknij skrzynie PPM.'
+    - '&fJedno otwarcie zuzywa jeden klucz.'
+drops: {}

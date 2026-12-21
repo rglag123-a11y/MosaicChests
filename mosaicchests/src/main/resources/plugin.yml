@@ -1,0 +1,17 @@
+name: MosaicChests
+version: 1.0.2
+main: pl.mosaicchests.MosaicChests
+api-version: '1.21.4'
+author: przek0nanie_
+softdepend: [MosaicItems, ViaVersion]
+commands:
+  mosaicchests:
+    aliases: [mch, case]
+    usage: /case help
+permissions:
+  mosaicchests.admin:
+    default: op
+  mosaicchests.open:
+    default: true
+  mosaicchests.preview:
+    default: true
